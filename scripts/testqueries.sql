@@ -1,6 +1,11 @@
 SELECT * FROM Suppliers;
 SELECT CompanyName, PhoneNumber FROM Suppliers;
-SELECT ContactPerson, addressLine FROM Suppliers WHERE Id = 3;
+--Visar leverantörer med hela adressen!!!
+SELECT Suppliers.CompanyName, Addresses.AddressLine, PostalCodes.PostalCode, Cities.City
+FROM Suppliers
+JOIN Addresses ON Suppliers.AddressId = Addresses.Id
+JOIN PostalCodes ON Addresses.PostalCodeId = PostalCodes.Id
+JOIN Cities ON PostalCodes.CityId = Cities.Id;
 --Visar alla råvaror och deras leverantörer!!!
 SELECT RawMaterials.Name, Suppliers.CompanyName
 FROM RawMaterials

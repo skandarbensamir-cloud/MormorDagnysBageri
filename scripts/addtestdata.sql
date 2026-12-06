@@ -1,26 +1,61 @@
+INSERT INTO Cities(
+    City
+)VALUES(
+    'Goteborg'
+),(
+    'Kungalv'
+),(
+    'Molndal'
+);
+INSERT INTO PostalCodes(
+   PostalCode,
+   CityId
+)VALUES(
+    '411 05',
+    1
+),(
+    '442 31',
+    2
+),(
+    '431 30',
+    3
+);
+INSERT INTO Addresses(
+  AddressLine,
+  PostalCodeId
+)VALUES(
+    'Storgatan 5',
+    2
+),(
+    'Bogatan 17',
+    3
+),(
+    'Varvaderstorget',
+    1
+);
 INSERT INTO Suppliers(
     CompanyName,
     Contactperson,
-    AddressLine,
+    AddressId,
     PhoneNumber,
     Email
 
 )VALUES(
   'MjolBoende AB',
   'Elias Ahmed',
-  'Storgatan 5',
+  1,
   '070-4567875',
   'Info@Mjolboende.com'
 ),(
   'Graddhyllan AB',
   'Niklas Niklasson',
-  'Bogatan 17',
+  2,
   '070-76854948',
   'More@Graddhyllan.se'
 ),(
     'Kryddbodet i Goteborg',
     'Wade Willson',
-    'Varvaderstorget',
+    3,
     '031-540098',
     'Contactwadewillson@kryddbodet.com'
 );
